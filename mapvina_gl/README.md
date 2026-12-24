@@ -16,7 +16,6 @@
 [![Pub Version](https://img.shields.io/pub/v/mapvina_gl)](https://pub.dev/packages/mapvina_gl)
 [![likes](https://img.shields.io/pub/likes/mapvina_gl?logo=flutter)](https://pub.dev/packages/mapvina_gl)
 [![Pub Points](https://img.shields.io/pub/points/mapvina_gl)](https://pub.dev/packages/mapvina_gl/score)
-[![stars](https://badgen.net/github/stars/mapvina/flutter-mapvina-gl?label=stars&color=green&icon=github)](https://github.com/mapvina/flutter-mapvina-gl/stargazers)
 [![melos](https://img.shields.io/badge/maintained%20with-melos-f700ff.svg?style=flat-square)](https://github.com/invertase/melos)
 
 Flutter MapVina GL lets you embed **interactive, vector-tile based, fully styleable maps** directly inside your Flutter app across mobile & web.
@@ -169,8 +168,8 @@ Request permissions at runtime yourself (e.g. via the [`location`](https://pub.d
 Include the following JavaScript and CSS files in the `<head>` of your `web/index.html` file:
 
 ```html
-<script src='https://unpkg.io/github/mapvina-gl@^5.24.0/dist/mapvina-gl.js'></script>
-<link href='https://unpkg.io/github/mapvina-gl@^5.24.0/dist/mapvina-gl.css' rel='stylesheet'/>
+<script src='https://unpkg.com/mapvina-gl@^1.1.0/dist/mapvina-gl.js'></script>
+<link href='https://unpkg.com/mapvina-gl@^1.1.0/dist/mapvina-gl.css' rel='stylesheet'/>
 ```
 
 ---
@@ -382,7 +381,7 @@ Please read the full [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR
 ---
 
 ## Getting Help
-* Join our [Slack](https://slack.openstreetmap.us/) channel
+* [Open an issue](https://github.com/mapvina/flutter-mapvina-gl/issues) for bugs and feature requests
 * StackOverflow tag: [#mapvina](https://stackoverflow.com/questions/tagged/mapvina)
 * Discussions: https://github.com/mapvina/flutter-mapvina-gl/issues
 * Bugs / Features: [Open an issue](https://github.com/mapvina/flutter-mapvina-gl/issues/new) (include reproduction details/logs where possible)
